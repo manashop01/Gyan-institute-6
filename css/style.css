@@ -1,0 +1,300 @@
+:root {
+    --primary: #002856;
+    --primary-container: #003e7e;
+    --on-primary: #ffffff;
+    --secondary: #735c00;
+    --secondary-container: #fed65b;
+    --on-secondary-container: #745c00;
+    --background: #fcf9f8;
+    --surface: #fcf9f8;
+    --on-surface: #1c1b1b;
+    --on-surface-variant: #434750;
+    --outline-variant: #c3c6d2;
+    --font-main: 'Manrope', sans-serif;
+    --transition-smooth: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.2s ease-out;
+}
+
+@keyframes pulse-whatsapp {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.4); }
+    70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+@keyframes gradient-move {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--background);
+    color: var(--on-surface);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+    background: var(--outline-variant);
+    border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary-container);
+}
+
+/* Premium Animations */
+
+/* Scroll Reveal */
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered Delay */
+.reveal-delay-1 { transition-delay: 0.1s; }
+.reveal-delay-2 { transition-delay: 0.2s; }
+.reveal-delay-3 { transition-delay: 0.3s; }
+
+/* 3D Tilt Card */
+.tilt-card {
+    transition: transform 0.1s ease-out, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+}
+
+.tilt-card:hover {
+    box-shadow: 0 20px 40px rgba(0, 40, 86, 0.15);
+}
+
+.tilt-inner {
+    transform: translateZ(20px);
+}
+
+/* Hover Effects */
+.hover-zoom {
+    overflow: hidden;
+}
+
+.hover-zoom img {
+    transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.hover-zoom:hover img {
+    transform: scale(1.1);
+}
+
+/* Navbar Underline Animation */
+.nav-link {
+    position: relative;
+    padding-bottom: 4px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--secondary-container);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Button Pulse Effect */
+.btn-premium {
+    position: relative;
+    overflow: hidden;
+    transition: var(--transition-smooth);
+}
+
+.btn-premium::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    height: 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    transition: width 0.6s ease, height 0.6s ease;
+}
+
+.btn-premium:active::before {
+    width: 300px;
+    height: 300px;
+    opacity: 0;
+}
+
+/* Sticky Header */
+header {
+    background-color: white; /* Not transparent as requested */
+    transition: background-color 0.3s ease, backdrop-filter 0.3s ease, padding 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+header.scrolled {
+    background-color: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    box-shadow: 0 10px 30px -10px rgba(0, 40, 86, 0.1);
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-color: rgba(0, 40, 86, 0.1);
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.3);
+    z-index: 1000;
+    transition: var(--transition-smooth);
+    animation: pulse-whatsapp 2s infinite;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1) rotate(5deg);
+    background-color: #20ba5a;
+}
+
+/* Mobile Bottom Nav Hide/Show */
+nav.fixed.bottom-0 {
+    transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
+}
+
+nav.fixed.bottom-0.nav-hidden {
+    transform: translateY(100%);
+    opacity: 0;
+}
+
+/* Floating WhatsApp Button Adjustment when nav is hidden */
+.whatsapp-float.shifted {
+    bottom: 2rem;
+}
+
+/* Utility Classes */
+.pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+}
+
+.glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.fill-icon {
+    font-variation-settings: 'FILL' 1;
+}
+
+/* Header Text Refinement */
+.logo-text-container {
+    max-width: calc(100vw - 180px);
+}
+
+@media (max-width: 380px) {
+    .logo-text-container {
+        font-size: 9px;
+        max-width: 130px;
+    }
+}
+
+/* Section Spacing */
+section {
+    position: relative;
+}
+
+/* Hover Lift Effect */
+.hover-lift {
+    transition: var(--transition-smooth);
+}
+
+.hover-lift:hover {
+    transform: translateY(-10px);
+}
+
+/* Hover Glow */
+.hover-glow:hover {
+    box-shadow: 0 0 30px rgba(254, 214, 91, 0.3);
+    border-color: var(--secondary-container);
+}
+
+/* Gradient Background Animation */
+.animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient-move 8s ease infinite;
+}
+
+/* Typography Refinement */
+h1, h2, h3 {
+    letter-spacing: -0.02em;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* Responsive Fixes for Small Screens */
+@media (max-width: 640px) {
+    .whatsapp-float {
+        bottom: 5rem; /* Avoid clashing with bottom nav */
+        right: 1.5rem;
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* Swiper Customization */
+.swiper-pagination-bullet-active {
+    background: var(--primary) !important;
+}
+
+.swiper-button-next, .swiper-button-prev {
+    color: var(--primary) !important;
+    transform: scale(0.7);
+}

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | GYAN University of Skills</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary": "#ffffff",
+                    "secondary-container": "#fed65b",
+                    "on-tertiary-fixed": "#181c1e",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dcd9d9",
+                    "primary": "#002856",
+                    "surface-container-low": "#f6f3f2",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e5e2e1",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-error-container": "#93000a",
+                    "on-surface": "#1c1b1b",
+                    "on-primary-fixed": "#001b3d",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#325ea0",
+                    "primary-fixed": "#d6e3ff",
+                    "inverse-on-surface": "#f3f0ef",
+                    "on-tertiary": "#ffffff",
+                    "on-surface-variant": "#434750",
+                    "outline": "#737781",
+                    "on-primary": "#ffffff",
+                    "tertiary-fixed-dim": "#c3c7ca",
+                    "surface-variant": "#e5e2e1",
+                    "on-secondary-container": "#745c00",
+                    "on-primary-container": "#82abf2",
+                    "tertiary-fixed": "#e0e3e6",
+                    "on-primary-fixed-variant": "#114686",
+                    "inverse-surface": "#313030",
+                    "inverse-primary": "#a9c7ff",
+                    "on-secondary-fixed": "#241a00",
+                    "secondary": "#735c00",
+                    "surface-container": "#f0eded",
+                    "secondary-fixed": "#ffe088",
+                    "background": "#fcf9f8",
+                    "surface-bright": "#fcf9f8",
+                    "outline-variant": "#c3c6d2",
+                    "tertiary": "#262a2c",
+                    "surface-container-high": "#eae7e7",
+                    "on-secondary-fixed-variant": "#574500",
+                    "on-tertiary-container": "#a8abae",
+                    "primary-container": "#003e7e",
+                    "surface": "#fcf9f8",
+                    "on-error": "#ffffff",
+                    "tertiary-container": "#3c4042",
+                    "primary-fixed-dim": "#a9c7ff",
+                    "on-tertiary-fixed-variant": "#43474a",
+                    "on-background": "#1c1b1b"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "gutter": "24px",
+                    "unit": "8px",
+                    "stack-xs": "4px",
+                    "margin-desktop": "40px",
+                    "stack-xl": "80px",
+                    "container-max": "1280px",
+                    "stack-lg": "48px",
+                    "margin-mobile": "16px",
+                    "stack-sm": "12px",
+                    "stack-md": "24px"
+            },
+            "fontFamily": {
+                    "h2": ["Manrope"],
+                    "h1": ["Manrope"],
+                    "caption": ["Manrope"],
+                    "label-bold": ["Manrope"],
+                    "h3": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "body-md": ["Manrope"]
+            },
+            "fontSize": {
+                    "h2": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                    "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                    "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #fcf9f8;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-white/95 dark:bg-slate-900/95 backdrop-blur-md fixed top-0 w-full z-50 border-b border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 md:px-12 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#003E7E]" data-icon="school">school</span>
+<span class="text-2xl font-extrabold text-[#003E7E] dark:text-blue-200 tracking-tighter">GYAN</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#003E7E] transition-colors" href="#">Home</a>
+<a class="text-[#003E7E] font-bold border-b-2 border-amber-500 pb-1" href="#">About Us</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#003E7E] transition-colors" href="#">Courses</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#003E7E] transition-colors" href="#">Gallery</a>
+</nav>
+<button class="bg-[#003E7E] text-white px-6 py-2 rounded-lg font-label-bold active:scale-95 duration-150 transition-all">Contact Now</button>
+</div>
+</header>
+<main class="pt-16 pb-24">
+<!-- Hero Section -->
+<section class="relative h-[530px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Campus Architecture" class="w-full h-full object-cover grayscale-[20%] brightness-[0.4]" data-alt="Wide angle shot of modern university campus architecture with glass facades reflecting a soft blue morning sky and lush greenery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcIqA33FWKjHyPSUMauqIqC0s3nUOIvTwiq_zQbcFqZ7wMfuHK1rzkZGxFrvYgFeD2cKhj0Ovr05FBFMglVpwv5HV5lXiAx6pbmr1ocM-BZTBXsMyS8Lo8RsZbQdvJuhBNXZ7c4YUWKK4Ye3Rew9CRIFEqdHHcYML_usDDvVv2mWjunJlKh-LuWsoctTR2dheazcZALwFgUPGWOIUCsHQIJXwjpf-GBexIlr1OA2sZTA4sHJzCIt4ECJ5zmP2C9e2LqOYN6lKuSLre"/>
+</div>
+<div class="relative z-10 max-w-[1280px] mx-auto px-6 md:px-12 w-full text-white">
+<span class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container font-label-bold rounded-full mb-6">ESTABLISHED 1998</span>
+<h1 class="font-h1 text-h1 max-w-3xl mb-6">Empowering Minds Through Skill-Based Academic Excellence</h1>
+<p class="font-body-lg text-body-lg max-w-2xl text-slate-200">GYAN Institute stands at the forefront of contemporary education, blending rigorous academic standards with practical industry-ready skills.</p>
+</div>
+</section>
+<!-- Profile Section: Director -->
+<section class="py-stack-xl max-w-[1280px] mx-auto px-6 md:px-12">
+<div class="flex flex-col md:flex-row gap-16 items-center">
+<div class="w-full md:w-5/12 relative">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-secondary-container"></div>
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl border-4 border-white">
+<img alt="Director Deepti Mahajan" class="w-full h-full object-cover" data-alt="Professional portrait of a middle-aged female educator with a warm smile, wearing professional business attire, in a bright office setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNTeLD5J_BX-3ckTQOPRLciXXLreOLl6O8eTVcviJvcX5RScKPbVnSeNLixaE2jzV5cp9B5ewgMbZvQCypnYcBdBAxcGKquyIYuqlaoJRwhYFq_By-P4wIPVwBqzqSZsb7LkH5bYlr2kJg1oG9082Y22QlKCS1M0N--jo1AVckuSFT9zYmAjXUx0cpTulnZtxw8MxZC6zBgqCSmIxMVTk9HBFPTy1Dhw5t4xhK77QO1ByPdqpZV183I6X_TafE58emvBPd7Fs0Cj8y"/>
+</div>
+<div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-primary"></div>
+</div>
+<div class="w-full md:w-7/12">
+<h2 class="font-h2 text-h2 text-primary mb-2">Director's Vision</h2>
+<h3 class="font-h3 text-h3 text-secondary mb-6 italic">Prof. Deepti Mahajan</h3>
+<div class="space-y-4 text-on-surface-variant font-body-md">
+<p>Under the visionary leadership of Prof. Deepti Mahajan, GYAN Institute has transformed from a local training center into a premier hub for academic and professional growth. With over 25 years of experience in educational management, she believes that education should be more than just textbook learning.</p>
+<p class="border-l-4 border-secondary-container pl-6 py-2 font-body-lg italic text-primary">"Our mission is to create lifelong learners who are equipped with the emotional intelligence and technical prowess to navigate an ever-evolving global landscape."</p>
+<p>Her focus on "Skill-First" pedagogy ensures that every student who walks through our doors is prepared not just for a job, but for a career defined by innovation and leadership.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Teaching Philosophy: Bento Grid -->
+<section class="py-stack-xl bg-surface-container-low">
+<div class="max-w-[1280px] mx-auto px-6 md:px-12">
+<div class="text-center mb-16">
+<h2 class="font-h2 text-h2 text-primary">Core Teaching Philosophy</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto mt-4">We believe in a holistic approach to education that balances three critical pillars of success.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white p-8 rounded-xl border-t-[3px] border-secondary-container shadow-sm hover:shadow-md transition-all group">
+<div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white" data-icon="experiment">experiment</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-4">Applied Learning</h3>
+<p class="text-on-surface-variant">Theory meets practice in our state-of-the-art labs and simulation centers. Students tackle real-world problems from day one.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 rounded-xl border-t-[3px] border-secondary-container shadow-sm hover:shadow-md transition-all group">
+<div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white" data-icon="groups">groups</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-4">Collaborative Spirit</h3>
+<p class="text-on-surface-variant">Great ideas happen together. Our pedagogy emphasizes peer-to-peer learning and cross-functional team projects.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 rounded-xl border-t-[3px] border-secondary-container shadow-sm hover:shadow-md transition-all group">
+<div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+<span class="material-symbols-outlined text-primary group-hover:text-white" data-icon="trending_up">trending_up</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-4">Continuous Evolution</h3>
+<p class="text-on-surface-variant">The world changes fast; our curriculum changes faster. We integrate emerging technologies and industry trends annually.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us: Asymmetric Layout -->
+<section class="py-stack-xl max-w-[1280px] mx-auto px-6 md:px-12">
+<div class="flex flex-col lg:flex-row gap-12">
+<div class="lg:w-1/2">
+<h2 class="font-h2 text-h2 text-primary mb-8">Why Choose GYAN?</h2>
+<div class="space-y-10">
+<div class="flex gap-6">
+<div class="shrink-0 text-secondary-container">
+<span class="material-symbols-outlined text-4xl" data-icon="verified" data-weight="fill">verified</span>
+</div>
+<div>
+<h4 class="font-h3 text-[20px] text-primary mb-2">Global Accreditation</h4>
+<p class="text-on-surface-variant">Our certifications are recognized by leading international bodies and Fortune 500 companies globally.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0 text-secondary-container">
+<span class="material-symbols-outlined text-4xl" data-icon="workspace_premium" data-weight="fill">workspace_premium</span>
+</div>
+<div>
+<h4 class="font-h3 text-[20px] text-primary mb-2">Expert Faculty</h4>
+<p class="text-on-surface-variant">Learn from PhD holders and industry veterans who bring decades of field experience to the classroom.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="shrink-0 text-secondary-container">
+<span class="material-symbols-outlined text-4xl" data-icon="school" data-weight="fill">school</span>
+</div>
+<div>
+<h4 class="font-h3 text-[20px] text-primary mb-2">100% Placement Support</h4>
+<p class="text-on-surface-variant">Our dedicated career cell works tirelessly to bridge the gap between our graduates and top employers.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:w-1/2 grid grid-cols-2 gap-4 h-[500px]">
+<div class="bg-slate-200 rounded-xl overflow-hidden row-span-2 shadow-sm">
+<img alt="Student life" class="w-full h-full object-cover" data-alt="Students collaborating in a bright, modern university library with wood textures and warm natural light filtering through large windows." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkqATYGlMfKj6a7RQa-goS2Lp7YDaBCECyB5Zud4TGdJr8ZmnipCglwCOfeG6ALv9oI1BAKR6cqWexc3GhcQhszqF5KrILvzL2ZxJiHiQeVeI5SXI0-I_DqaogKfZccAfOWyB-jMcHTicqk_DXJR9Te_09CtGVu3LUSbT3Hb8apz9_uHJS8yqe2vbZZaHp1B5OgILqbdP0XUJnFcsfqkH4us1qXLhiOvx1mQW1lOtTErDh6U9g1m7caCfpWm5u3te9JPHCpaeJv5Ux"/>
+</div>
+<div class="bg-slate-200 rounded-xl overflow-hidden shadow-sm">
+<img alt="Research lab" class="w-full h-full object-cover" data-alt="Close up of a modern technology lab with high-tech equipment and a clean white aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxedbjjJLRNckOm4WbfhGjC7kSWDXk1Pj3Q3v1Lh6USwkoyJ-v54-y0iVsS0tPHcEhaKzX2mosKmqUDxr8nrycDWYhHAfSPSAwKQby-HPfp49tpEs0dmZ3who22hVeX2pnFv2eCLTNaudGv7yBWC3fEq-D-XoW2NvWWPfRhkyX3Gvr2DyLz21bR0JtexD-6vG0ipsX83kvcs6jfB7XWjQGyzQudPfH1egMwPkUXaMFXbZlmo6lTRvSS4CFvvolhbM9U7m8x5SOWkIq"/>
+</div>
+<div class="bg-primary rounded-xl p-8 flex flex-col justify-end text-white shadow-lg">
+<div class="text-h1 font-h1 text-secondary-container">98%</div>
+<div class="font-label-bold">SUCCESS RATE</div>
+<p class="text-sm text-slate-300 mt-2">Graduates placed within 6 months of course completion.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-50 dark:bg-slate-950 w-full pt-12 pb-24 md:pb-12 border-t border-slate-200 dark:border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-6 md:px-12 max-w-[1280px] mx-auto">
+<div>
+<div class="text-xl font-bold text-[#003E7E] dark:text-blue-200 mb-4">GYAN</div>
+<p class="text-slate-600 dark:text-slate-400 font-manrope text-sm leading-relaxed">Defining the future of skills and academic excellence through innovative pedagogy and global partnerships.</p>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="flex flex-col gap-3">
+<a class="text-slate-600 dark:text-slate-400 font-manrope text-sm hover:text-amber-600 transition-all underline-offset-4" href="#">About Us</a>
+<a class="text-slate-600 dark:text-slate-400 font-manrope text-sm hover:text-amber-600 transition-all underline-offset-4" href="#">Facilities</a>
+</div>
+<div class="flex flex-col gap-3">
+<a class="text-slate-600 dark:text-slate-400 font-manrope text-sm hover:text-amber-600 transition-all underline-offset-4" href="#">Privacy Policy</a>
+<a class="text-slate-600 dark:text-slate-400 font-manrope text-sm hover:text-amber-600 transition-all underline-offset-4" href="#">Careers</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-bold text-primary mb-4">Subscribe to Newsletter</h4>
+<div class="flex gap-2">
+<input class="flex-1 bg-white border border-slate-200 rounded-lg px-4 text-sm focus:border-primary outline-none transition-all" placeholder="Your Email" type="email"/>
+<button class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-lg text-sm font-bold">Join</button>
+</div>
+</div>
+</div>
+<div class="max-w-[1280px] mx-auto px-6 md:px-12 mt-12 pt-8 border-t border-slate-200 text-center">
+<p class="text-slate-500 font-manrope text-sm">© 2024 GYAN University of Skills. All Rights Reserved.</p>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center h-16 px-4 pb-safe">
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[11px] font-manrope font-semibold">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#003E7E] dark:text-blue-300 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-3 py-1">
+<span class="material-symbols-outlined" data-icon="book_5">book_5</span>
+<span class="text-[11px] font-manrope font-semibold">About</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="text-[11px] font-manrope font-semibold">Gallery</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span class="text-[11px] font-manrope font-semibold">Contact</span>
+</div>
+</div>
+</nav>
+</body></html>

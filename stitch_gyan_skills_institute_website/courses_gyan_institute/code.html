@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Courses | GYAN University of Skills</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-secondary": "#ffffff",
+                        "secondary-container": "#fed65b",
+                        "on-tertiary-fixed": "#181c1e",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#dcd9d9",
+                        "primary": "#002856",
+                        "surface-container-low": "#f6f3f2",
+                        "error": "#ba1a1a",
+                        "surface-container-highest": "#e5e2e1",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-error-container": "#93000a",
+                        "on-surface": "#1c1b1b",
+                        "on-primary-fixed": "#001b3d",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#325ea0",
+                        "primary-fixed": "#d6e3ff",
+                        "inverse-on-surface": "#f3f0ef",
+                        "on-tertiary": "#ffffff",
+                        "on-surface-variant": "#434750",
+                        "outline": "#737781",
+                        "on-primary": "#ffffff",
+                        "tertiary-fixed-dim": "#c3c7ca",
+                        "surface-variant": "#e5e2e1",
+                        "on-secondary-container": "#745c00",
+                        "on-primary-container": "#82abf2",
+                        "tertiary-fixed": "#e0e3e6",
+                        "on-primary-fixed-variant": "#114686",
+                        "inverse-surface": "#313030",
+                        "inverse-primary": "#a9c7ff",
+                        "on-secondary-fixed": "#241a00",
+                        "secondary": "#735c00",
+                        "surface-container": "#f0eded",
+                        "secondary-fixed": "#ffe088",
+                        "background": "#fcf9f8",
+                        "surface-bright": "#fcf9f8",
+                        "outline-variant": "#c3c6d2",
+                        "tertiary": "#262a2c",
+                        "surface-container-high": "#eae7e7",
+                        "on-secondary-fixed-variant": "#574500",
+                        "on-tertiary-container": "#a8abae",
+                        "primary-container": "#003e7e",
+                        "surface": "#fcf9f8",
+                        "on-error": "#ffffff",
+                        "tertiary-container": "#3c4042",
+                        "primary-fixed-dim": "#a9c7ff",
+                        "on-tertiary-fixed-variant": "#43474a",
+                        "on-background": "#1c1b1b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "unit": "8px",
+                        "stack-xs": "4px",
+                        "margin-desktop": "40px",
+                        "stack-xl": "80px",
+                        "container-max": "1280px",
+                        "stack-lg": "48px",
+                        "margin-mobile": "16px",
+                        "stack-sm": "12px",
+                        "stack-md": "24px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Manrope"],
+                        "h1": ["Manrope"],
+                        "caption": ["Manrope"],
+                        "label-bold": ["Manrope"],
+                        "h3": ["Manrope"],
+                        "body-lg": ["Manrope"],
+                        "body-md": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "h2": ["36px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700"}],
+                        "h1": ["48px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "caption": ["12px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "label-bold": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "h3": ["24px", {"lineHeight": "1.3", "fontWeight": "700"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .course-card-hover:hover {
+            box-shadow: 0 10px 30px -10px rgba(0, 62, 126, 0.15);
+            transform: translateY(-4px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md antialiased">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 md:px-12 max-w-[1280px] mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#003E7E] text-3xl" data-icon="school">school</span>
+<span class="text-2xl font-extrabold text-[#003E7E] dark:text-blue-200 tracking-tighter font-manrope antialiased tracking-tight">GYAN</span>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#003E7E] transition-colors" href="#">Home</a>
+<a class="text-[#003E7E] font-bold border-b-2 border-amber-500 pb-1" href="#">Courses</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#003E7E] transition-colors" href="#">Gallery</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-[#003E7E] transition-colors" href="#">Contact</a>
+<button class="bg-[#002856] text-white px-6 py-2 rounded-lg font-label-bold active:scale-95 duration-150">Contact Now</button>
+</nav>
+<button class="md:hidden text-[#003E7E]">
+<span class="material-symbols-outlined text-3xl" data-icon="menu">menu</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32">
+<!-- Hero Section -->
+<section class="max-w-[1280px] mx-auto px-6 md:px-12 mb-stack-xl">
+<div class="bg-[#002856] rounded-3xl overflow-hidden flex flex-col md:flex-row items-center">
+<div class="p-8 md:p-16 md:w-3/5">
+<span class="bg-secondary-container text-on-secondary-fixed-variant px-4 py-1 rounded-full text-label-bold mb-stack-sm inline-block uppercase tracking-wider">Academic Excellence</span>
+<h1 class="text-white font-h1 text-h1 mb-stack-md leading-tight">Nurturing Minds, Building Futures.</h1>
+<p class="text-primary-fixed font-body-lg text-body-lg mb-stack-lg max-w-xl opacity-90">Discover our comprehensive curriculum designed to empower students with critical thinking, creative problem-solving, and a lifelong passion for learning.</p>
+<div class="flex gap-4">
+<button class="bg-secondary-container text-on-secondary-fixed px-8 py-3 rounded-xl font-label-bold hover:brightness-105 transition-all">Explore Programs</button>
+<button class="border border-white/30 text-white px-8 py-3 rounded-xl font-label-bold hover:bg-white/10 transition-all">Download Brochure</button>
+</div>
+</div>
+<div class="md:w-2/5 h-64 md:h-full min-h-[400px] relative">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="focused students in a modern library environment with soft natural lighting and professional academic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl5Bksw7cwUrGkBzEBNZboteSBw9Nl01r8KL5H_EhNb3yosLZb9rXm4L_HECn0HtK9VS6Z8drIjfx9SpQJquIlfKuOrK3jQs7xcI0QQ6K64mA5lrb7_BX5wEBL1X21ankW2MgN6gD_DyaqXv_uABGhAvnTEoNXOsUxVfGBEbUA-1rHwZjLW_L_sIRaCe7DzB8e6CDyDYzrQOKl4WabW9RRyez0uRbIGsxvaSnVApsnXzWMQWYtClgPVfVO5b4IYh47WFXxxJf4hsBv"/>
+<div class="absolute inset-0 bg-gradient-to-r from-[#002856] via-transparent to-transparent md:block hidden"></div>
+</div>
+</div>
+</section>
+<!-- Foundation Stage Section -->
+<section class="max-w-[1280px] mx-auto px-6 md:px-12 mb-stack-xl">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-stack-lg gap-4">
+<div>
+<h2 class="font-h2 text-h2 text-primary mb-2">Foundation Stage</h2>
+<p class="text-outline font-body-md max-w-2xl">Building strong academic pillars for young learners through classes 3 to 10, focusing on holistic development and conceptual clarity.</p>
+</div>
+<div class="flex items-center gap-2 text-secondary font-label-bold">
+<span>Scroll to explore</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Bento Grid for Foundation Stage -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Class 3-5 -->
+<div class="md:col-span-2 group course-card-hover transition-all duration-300 bg-white border border-outline-variant rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-secondary"></div>
+<div>
+<div class="bg-secondary/10 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary" data-icon="child_care">child_care</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-stack-sm">Primary Years (Classes 3-5)</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Introduction to formalized learning with emphasis on literacy, numeracy, and environmental awareness through play-way methods.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="check_circle">check_circle</span> Interactive Storytelling
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="check_circle">check_circle</span> Basic STEAM Introduction
+                            </li>
+</ul>
+</div>
+<button class="w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-label-bold hover:bg-primary hover:text-white transition-all">Enquire Now</button>
+</div>
+<!-- Class 6-8 -->
+<div class="md:col-span-2 group course-card-hover transition-all duration-300 bg-white border border-outline-variant rounded-2xl p-8 flex flex-col justify-between relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-secondary"></div>
+<div>
+<div class="bg-secondary/10 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary" data-icon="science">science</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-stack-sm">Middle School (Classes 6-8)</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Transitioning to deeper academic inquiry. Encouraging scientific temper and analytical skills across diverse subjects.</p>
+<ul class="space-y-3 mb-8">
+<li class="flex items-center gap-3 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="check_circle">check_circle</span> Laboratory-based Learning
+                            </li>
+<li class="flex items-center gap-3 text-on-surface-variant text-sm">
+<span class="material-symbols-outlined text-secondary text-lg" data-icon="check_circle">check_circle</span> Advanced Linguistic Skills
+                            </li>
+</ul>
+</div>
+<button class="w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-label-bold hover:bg-primary hover:text-white transition-all">Enquire Now</button>
+</div>
+<!-- Class 9-10 -->
+<div class="md:col-span-4 group course-card-hover transition-all duration-300 bg-white border border-outline-variant rounded-2xl p-8 flex flex-col md:flex-row gap-8 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-secondary"></div>
+<div class="md:w-1/2">
+<div class="bg-secondary/10 w-12 h-12 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary" data-icon="menu_book">menu_book</span>
+</div>
+<h3 class="font-h3 text-h3 text-primary mb-stack-sm">Secondary School (Classes 9-10)</h3>
+<p class="text-on-surface-variant font-body-md mb-6">Rigorous academic preparation for board examinations with specialized coaching for foundational competitive exams (NTSE, Olympiads).</p>
+<div class="grid grid-cols-2 gap-4 mb-8">
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="text-secondary font-label-bold block mb-1">Board Prep</span>
+<p class="text-xs text-on-surface-variant">Intensive Mock Series &amp; Revision</p>
+</div>
+<div class="bg-surface-container-low p-4 rounded-xl">
+<span class="text-secondary font-label-bold block mb-1">Mentorship</span>
+<p class="text-xs text-on-surface-variant">1-on-1 Academic Counseling</p>
+</div>
+</div>
+</div>
+<div class="md:w-1/2 flex flex-col justify-end">
+<img class="rounded-xl h-48 object-cover mb-6" data-alt="student writing notes with laptop and textbook in a bright workspace, professional study aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAsb7ShEUUAhcsNi2pPBIhFq2JIs3VQhDUUv5G7t0P5V3pjyFnpmdpC5DW7FBTOWpRcGZKPA8-D6E0wG9f766uR-6MnOfeN3olzrkxyU9t2rpABPQwQlvD3NsWfyqVYl88t0inQM-DuMsbpQ-jKWTpzrvoGit7ehvaospsaVHS2eovc4lD6bNjijwTnuWBQb8SNqSVmreG4FA1CM62zeGeu6wfJYJDBDkEbGHmS98mFJmPLmYW_yFyWuI4SKW_LUiQQinWB1lweZLk_"/>
+<button class="w-full py-4 px-6 rounded-lg bg-primary text-white font-label-bold hover:bg-primary-container transition-all">Start Your Foundation Journey</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Senior Secondary Section -->
+<section class="max-w-[1280px] mx-auto px-6 md:px-12">
+<div class="text-center mb-stack-xl">
+<span class="text-secondary font-label-bold uppercase tracking-widest block mb-4">Higher Education</span>
+<h2 class="font-h2 text-h1 text-primary mb-6">Senior Secondary Programs</h2>
+<p class="text-on-surface-variant font-body-lg max-w-3xl mx-auto">Specialized streams designed to propel students into their dream careers. Choose the path that aligns with your passion and professional goals.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Medical -->
+<div class="bg-white rounded-2xl border border-outline-variant p-1 shadow-sm course-card-hover transition-all duration-300">
+<div class="h-40 rounded-t-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="medical equipment on desk with microscope in background and cool professional lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAbynOkOdU1krb9W-2prEVsXhQlgZfzf_Q9GO3kRiwNu7kXkXtuK9xaR17o_GZKuaQayTwDDcC0g5ocmldCAOcpSwMrHxUPesmqEFVcAp9kUPi2zBO5BS8XmHxhLjcdvoUJf0EK1qnGMx05K6FQdQJnGLhpU3uWF3dHRTB4bhoXbgUOBcacvRMCMFDx84lCHe7tdAY-xYSvmBX1J_J_Kqr1p6Q9RNHtgEe07BgA_yhTGOTdmyUG58HA5fILwMgnXgDOM7NBO9OUmxQF"/>
+</div>
+<div class="px-6 pb-8">
+<h4 class="font-h3 text-xl text-primary mb-3">Medical (PCB)</h4>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Integrated coaching for NEET and AIIMS alongside board syllabus. In-depth Biology and Chemistry focus.</p>
+<button class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface-container-high text-primary font-label-bold hover:bg-primary hover:text-white transition-all">
+                            Enquire Now <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Non-Med -->
+<div class="bg-white rounded-2xl border border-outline-variant p-1 shadow-sm course-card-hover transition-all duration-300">
+<div class="h-40 rounded-t-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="complex mathematical formulas on a chalkboard with artistic lighting and shallow depth of field" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUR9vxiI8Y8efGxhj5KcNEz4m8Ogjv8TjyYjB1axC9laVyPaA6-PORrkom3rdzOE1mEnl1wJRn80R74j84XXgZXlA6jIiBGSMIEYr730Uo8YlQSvyf1lYKuqfEVV8TZnlL67BISbA-7YUoOtKDUoO6n9XDZCQNRkyimhoibAyAea6YRVbVCCt0QyCizFoNPXr7wF9XUzntPo05MU3xixPdYxgpuKLdsbTPR-YWKxe2MLAXoFgTGOpiVDX9tPf38ibkHfrgwRXosaC2"/>
+</div>
+<div class="px-6 pb-8">
+<h4 class="font-h3 text-xl text-primary mb-3">Non-Medical (PCM)</h4>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Advanced preparation for JEE Main/Advanced and other engineering entrance exams with Physics &amp; Math mastery.</p>
+<button class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface-container-high text-primary font-label-bold hover:bg-primary hover:text-white transition-all">
+                            Enquire Now <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Commerce -->
+<div class="bg-white rounded-2xl border border-outline-variant p-1 shadow-sm course-card-hover transition-all duration-300">
+<div class="h-40 rounded-t-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="finance and accounting spreadsheets with calculator and fountain pen in professional office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgGIdzwWBRTR6Wb90_8J56ALNEjDBOvZ6XZHtRmL8qYjdFebFr4-FuDtYmJLirItcmURgumMz9tuTM8BBncu0obFpRL5NwkDGDtCynO8gcm2aWds_LRdAzvrLPcXtzfkiuE5tef207j-D7OxecSOvHvPgSoXCf7u3iuz7UI1lyWutWpBexULyXfGEB6eXKJggVcJzWXmdXHuOdQhXjLBi5BlB5A51aAB0j0uj2bBxyD86xogj1pglET1vhIxcw7aVOptP7-wH-BExU"/>
+</div>
+<div class="px-6 pb-8">
+<h4 class="font-h3 text-xl text-primary mb-3">Commerce</h4>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Comprehensive study of Accountancy, Economics, and Business Studies. Foundation for CA, CS, and MBA paths.</p>
+<button class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface-container-high text-primary font-label-bold hover:bg-primary hover:text-white transition-all">
+                            Enquire Now <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Arts -->
+<div class="bg-white rounded-2xl border border-outline-variant p-1 shadow-sm course-card-hover transition-all duration-300">
+<div class="h-40 rounded-t-xl overflow-hidden mb-6">
+<img class="w-full h-full object-cover" data-alt="neatly stacked classic books in a library with warm atmospheric lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuComQm2sXQptzXhBrxmQ2sCxD4MIo0On4mF_63ZrLjEa2Suow3LB4XfwJ2XhOojgbwrF-8ZwtzsUNtnpxAkwP3oFcaxtLaOwgZt5_LCJxkWjU7zXwbeTHSVfzzN-m-baA0GnZ2bFfu8YtLFPVE6Du2aohj4ApgF8UiEWMsAKTjxyRvofRRonu_QlZ-tIn_8SLVaEO-H1KosnjwpmmHOs-bWRc3pbu_7H3_QZA4YqkHdKii2X4O_80njcP7BwEzh4XoPKVvazPLyZnj7"/>
+</div>
+<div class="px-6 pb-8">
+<h4 class="font-h3 text-xl text-primary mb-3">Humanities (Arts)</h4>
+<p class="text-on-surface-variant text-sm mb-6 leading-relaxed">Fostering critical thought through History, Political Science, and Psychology. Preparation for Civil Services and Law.</p>
+<button class="w-full flex items-center justify-center gap-2 py-3 rounded-lg bg-surface-container-high text-primary font-label-bold hover:bg-primary hover:text-white transition-all">
+                            Enquire Now <span class="material-symbols-outlined text-sm" data-icon="open_in_new">open_in_new</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-12 pb-24 md:pb-12 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8 px-6 md:px-12 max-w-[1280px] mx-auto font-manrope text-sm">
+<div>
+<span class="text-xl font-bold text-[#003E7E] dark:text-blue-200 block mb-4">GYAN University of Skills</span>
+<p class="text-slate-600 dark:text-slate-400 max-w-xs mb-6">Empowering the next generation with academic excellence and professional skillsets since 1998.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-slate-400 hover:text-[#003E7E] cursor-pointer" data-icon="language">language</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-[#003E7E] cursor-pointer" data-icon="share">share</span>
+<span class="material-symbols-outlined text-slate-400 hover:text-[#003E7E] cursor-pointer" data-icon="mail">mail</span>
+</div>
+</div>
+<div>
+<span class="font-semibold text-[#003E7E] dark:text-blue-300 block mb-4">Quick Links</span>
+<ul class="space-y-3">
+<li><a class="text-slate-600 dark:text-slate-400 hover:text-amber-600 underline-offset-4 transition-all" href="#">About Us</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 hover:text-amber-600 underline-offset-4 transition-all" href="#">Facilities</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 hover:text-amber-600 underline-offset-4 transition-all" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-600 dark:text-slate-400 hover:text-amber-600 underline-offset-4 transition-all" href="#">Careers</a></li>
+</ul>
+</div>
+<div>
+<span class="font-semibold text-[#003E7E] dark:text-blue-300 block mb-4">Subscribe to Newsletter</span>
+<div class="flex gap-2 mb-4">
+<input class="bg-white border border-outline-variant rounded-lg px-4 py-2 w-full focus:outline-none focus:ring-2 focus:ring-primary/20" placeholder="Enter your email" type="email"/>
+<button class="bg-[#002856] text-white px-4 py-2 rounded-lg material-symbols-outlined" data-icon="send">send</button>
+</div>
+<p class="text-[10px] text-slate-400 uppercase tracking-widest">© 2024 GYAN University of Skills. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl md:hidden bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+<div class="flex justify-around items-center h-16 px-4 pb-safe">
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 active:bg-slate-100 scale-100 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="text-[11px] font-manrope font-semibold">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#003E7E] dark:text-blue-300 bg-blue-50 dark:bg-blue-900/30 rounded-xl px-3 py-1 scale-100 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="book_5">book_5</span>
+<span class="text-[11px] font-manrope font-semibold">Courses</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 active:bg-slate-100 scale-100 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="grid_view">grid_view</span>
+<span class="text-[11px] font-manrope font-semibold">Gallery</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 dark:text-slate-400 active:bg-slate-100 scale-100 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+<span class="text-[11px] font-manrope font-semibold">Contact</span>
+</a>
+</div>
+</nav>
+</body></html>

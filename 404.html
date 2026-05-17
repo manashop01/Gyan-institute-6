@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Page Not Found | GYAN University of Skills</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#002856",
+                    "primary-container": "#003e7e",
+                    "secondary-container": "#fed65b",
+                    "on-secondary-container": "#745c00",
+                    "background": "#fcf9f8",
+                    "surface": "#fcf9f8",
+                    "on-surface": "#1c1b1b",
+                    "on-surface-variant": "#434750",
+                    "outline-variant": "#c3c6d2",
+                    "secondary": "#735c00"
+            }
+          }
+        }
+      }
+    </script>
+    <script>
+        // Redirect to homepage after 3 seconds
+        setTimeout(function() {
+            window.location.href = '/index.html';
+        }, 3000);
+    </script>
+</head>
+<body class="bg-background text-on-surface flex items-center justify-center min-h-screen">
+    <div class="text-center px-6">
+        <div class="text-8xl font-black text-primary mb-4">404</div>
+        <h1 class="text-2xl font-bold text-primary-container mb-2">Page Not Found</h1>
+        <p class="text-on-surface-variant mb-8">Redirecting you to the homepage in a moment...</p>
+        <a href="index.html" class="px-8 py-4 bg-primary text-white font-black rounded-xl shadow-xl hover:brightness-110 transition-all inline-block">
+            Go to Homepage
+        </a>
+    </div>
+</body>
+</html>

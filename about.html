@@ -1,0 +1,272 @@
+﻿<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>About Us | GYAN University of Skills</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="css/style.css">
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary": "#002856",
+                    "primary-container": "#003e7e",
+                    "secondary-container": "#fed65b",
+                    "on-secondary-container": "#745c00",
+                    "background": "#fcf9f8",
+                    "surface": "#fcf9f8",
+                    "on-surface": "#1c1b1b",
+                    "on-surface-variant": "#434750",
+                    "outline-variant": "#c3c6d2"
+            },
+            "spacing": {
+                    "stack-xs": "4px",
+                    "stack-sm": "12px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "stack-xl": "80px",
+                    "container-max": "1280px"
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="bg-background text-on-surface">
+
+<!-- Header -->
+<header class="glass fixed top-0 w-full z-50 border-b border-slate-200 shadow-sm">
+    <nav class="flex justify-between items-center h-16 px-6 md:px-12 max-w-[1280px] mx-auto font-manrope antialiased tracking-tight">
+        <div class="flex items-center gap-3">
+            <img src="assets/images/logo.png" class="w-10 h-10 object-contain" alt="GYAN Logo">
+            <span class="text-[10px] sm:text-sm lg:text-xl font-extrabold text-primary-container tracking-tighter whitespace-nowrap logo-text-container">GYAN â€“ THE UNIVERSITY OF SKILLS</span>
+        </div>
+        <div class="hidden md:flex gap-4 lg:gap-8">
+            <a class="nav-link text-on-surface-variant font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+            <a class="nav-link text-primary-container font-bold active" href="about.html">About</a>
+            <a class="nav-link text-on-surface-variant font-medium hover:text-primary transition-colors" href="courses.html">Courses</a>
+            <a class="nav-link text-on-surface-variant font-medium hover:text-primary transition-colors" href="facilities.html">Facilities</a>
+            <a class="nav-link text-on-surface-variant font-medium hover:text-primary transition-colors" href="gallery.html">Gallery</a>
+            <a class="nav-link text-on-surface-variant font-medium hover:text-primary transition-colors" href="contact.html">Contact</a>
+        </div>
+        <a href="contact.html" class="bg-primary text-white px-6 py-2.5 rounded-xl font-black shadow-lg hover:shadow-primary/30 hover-lift active:scale-95 duration-150 transition-all text-sm">
+            Apply Now
+        </a>
+    </nav>
+</header>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/919878018003" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+    </svg>
+</a>
+
+<main class="pt-16">
+    <!-- Hero Section -->
+    <section class="relative h-[60vh] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img class="w-full h-full object-cover grayscale-[20%] brightness-[0.4]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCcIqA33FWKjHyPSUMauqIqC0s3nUOIvTwiq_zQbcFqZ7wMfuHK1rzkZGxFrvYgFeD2cKhj0Ovr05FBFMglVpwv5HV5lXiAx6pbmr1ocM-BZTBXsMyS8Lo8RsZbQdvJuhBNXZ7c4YUWKK4Ye3Rew9CRIFEqdHHcYML_usDDvVv2mWjunJlKh-LuWsoctTR2dheazcZALwFgUPGWOIUCsHQIJXwjpf-GBexIlr1OA2sZTA4sHJzCIt4ECJ5zmP2C9e2LqOYN6lKuSLre" alt="Campus">
+        </div>
+        <div class="relative z-10 max-w-[1280px] mx-auto px-6 md:px-12 w-full text-white reveal">
+            <span class="inline-block px-4 py-1 bg-secondary-container text-on-secondary-container font-bold rounded-full mb-6 text-xs uppercase tracking-widest">Established 2005</span>
+            <h1 class="text-3xl sm:text-4xl md:text-6xl font-extrabold max-w-3xl mb-6 leading-tight">Empowering Pathankot Since 2005</h1>
+            <p class="text-lg md:text-xl max-w-2xl text-slate-200">Gyan Institute is dedicated to providing high-quality education and professional skill training to students in the Pathankot region.</p>
+        </div>
+    </section>
+
+    <!-- Director's Profile -->
+    <section class="py-stack-xl max-w-[1280px] mx-auto px-6 md:px-12">
+        <div class="flex flex-col md:flex-row gap-16 items-center">
+            <div class="w-full md:w-5/12 relative reveal">
+                <div class="absolute -top-4 -left-4 w-24 h-24 border-t-4 border-l-4 border-secondary-container"></div>
+                <div class="aspect-[4/5] rounded-xl overflow-hidden shadow-xl border-4 border-white tilt-card">
+                    <img class="w-full h-full object-cover" src="assets/images/director.png" alt="Director Deepti Mahajan">
+                </div>
+                <div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-4 border-r-4 border-primary"></div>
+            </div>
+            <div class="w-full md:w-7/12 reveal reveal-delay-2">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-2">Director's Message</h2>
+                <h3 class="text-2xl font-bold text-secondary mb-6 italic">Mrs. Deepti Mahajan</h3>
+                <div class="space-y-4 text-on-surface-variant leading-relaxed">
+                    <p>Under the visionary leadership of Mrs. Deepti Mahajan, Gyan Institute has become a household name in Pathankot for quality coaching. Her passion for teaching and commitment to student success is the driving force behind the institute's excellence.</p>
+                    <p class="border-l-4 border-secondary-container pl-6 py-2 text-xl italic text-primary">"Our goal is to provide a learning environment that not only prepares students for exams but for life's challenges through practical skill development."</p>
+                    <p>With a focus on modern teaching aids like smart boards and a personalized approach to each student, she ensures that learning is both engaging and effective.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophy -->
+    <section class="py-stack-xl bg-slate-50">
+        <div class="max-w-[1280px] mx-auto px-6 md:px-12">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary">Core Teaching Philosophy</h2>
+                <p class="text-on-surface-variant max-w-2xl mx-auto mt-4">We believe in a holistic approach to education that balances three critical pillars of success.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="reveal bg-white p-8 rounded-xl border-t-[3px] border-secondary-container shadow-sm hover:shadow-md transition-all group tilt-card">
+                    <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span class="material-symbols-outlined text-primary group-hover:text-white">experiment</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">Applied Learning</h3>
+                    <p class="text-on-surface-variant">Theory meets practice in our state-of-the-art labs and simulation centers. Students tackle real-world problems from day one.</p>
+                </div>
+                <div class="reveal reveal-delay-1 bg-white p-8 rounded-xl border-t-[3px] border-secondary-container shadow-sm hover:shadow-md transition-all group tilt-card">
+                    <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span class="material-symbols-outlined text-primary group-hover:text-white">groups</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">Collaborative Spirit</h3>
+                    <p class="text-on-surface-variant">Great ideas happen together. Our pedagogy emphasizes peer-to-peer learning and cross-functional team projects.</p>
+                </div>
+                <div class="reveal reveal-delay-2 bg-white p-8 rounded-xl border-t-[3px] border-secondary-container shadow-sm hover:shadow-md transition-all group tilt-card">
+                    <div class="w-14 h-14 bg-primary/5 rounded-full flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                        <span class="material-symbols-outlined text-primary group-hover:text-white">trending_up</span>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4">Continuous Evolution</h3>
+                    <p class="text-on-surface-variant">The world changes fast; our curriculum changes faster. We integrate emerging technologies and industry trends annually.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-stack-xl max-w-[1280px] mx-auto px-6 md:px-12">
+        <div class="flex flex-col lg:flex-row gap-12">
+            <div class="lg:w-1/2 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-8">Why Choose GYAN?</h2>
+                <div class="space-y-10">
+                    <div class="flex gap-6">
+                        <div class="shrink-0 text-secondary-container">
+                            <span class="material-symbols-outlined text-4xl fill-icon">verified</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-primary mb-2">Global Accreditation</h4>
+                            <p class="text-on-surface-variant">Our certifications are recognized by leading international bodies and Fortune 500 companies globally.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="shrink-0 text-secondary-container">
+                            <span class="material-symbols-outlined text-4xl fill-icon">workspace_premium</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-primary mb-2">Expert Faculty</h4>
+                            <p class="text-on-surface-variant">Learn from PhD holders and industry veterans who bring decades of field experience to the classroom.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-6">
+                        <div class="shrink-0 text-secondary-container">
+                            <span class="material-symbols-outlined text-4xl fill-icon">school</span>
+                        </div>
+                        <div>
+                            <h4 class="text-xl font-bold text-primary mb-2">100% Placement Support</h4>
+                            <p class="text-on-surface-variant">Our dedicated career cell works tirelessly to bridge the gap between our graduates and top employers.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:w-1/2 grid grid-cols-2 gap-4 lg:h-[500px] h-[400px] reveal reveal-delay-2">
+                <div class="bg-slate-200 rounded-xl overflow-hidden row-span-2 shadow-sm hover-zoom">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkqATYGlMfKj6a7RQa-goS2Lp7YDaBCECyB5Zud4TGdJr8ZmnipCglwCOfeG6ALv9oI1BAKR6cqWexc3GhcQhszqF5KrILvzL2ZxJiHiQeVeI5SXI0-I_DqaogKfZccAfOWyB-jMcHTicqk_DXJR9Te_09CtGVu3LUSbT3Hb8apz9_uHJS8yqe2vbZZaHp1B5OgILqbdP0XUJnFcsfqkH4us1qXLhiOvx1mQW1lOtTErDh6U9g1m7caCfpWm5u3te9JPHCpaeJv5Ux" alt="Students">
+                </div>
+                <div class="bg-slate-200 rounded-xl overflow-hidden shadow-sm hover-zoom">
+                    <img class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxedbjjJLRNckOm4WbfhGjC7kSWDXk1Pj3Q3v1Lh6USwkoyJ-v54-y0iVsS0tPHcEhaKzX2mosKmqUDxr8nrycDWYhHAfSPSAwKQby-HPfp49tpEs0dmZ3who22hVeX2pnFv2eCLTNaudGv7yBWC3fEq-D-XoW2NvWWPfRhkyX3Gvr2DyLz21bR0JtexD-6vG0ipsX83kvcs6jfB7XWjQGyzQudPfH1egMwPkUXaMFXbZlmo6lTRvSS4CFvvolhbM9U7m8x5SOWkIq" alt="Lab">
+                </div>
+                <div class="bg-primary rounded-xl p-8 flex flex-col justify-end text-white shadow-lg tilt-card">
+                    <div class="text-5xl font-bold text-secondary-container">98%</div>
+                    <div class="text-xs font-bold uppercase tracking-widest mt-2">Success Rate</div>
+                    <p class="text-sm text-slate-300 mt-2">Graduates placed within 6 months.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-50 pt-16 pb-24 md:pb-12 border-t border-slate-200">
+    <div class="max-w-[1280px] mx-auto px-6 md:px-12 grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div class="space-y-4">
+            <div class="text-2xl font-bold text-primary">GYAN â€“ THE UNIVERSITY OF SKILLS</div>
+            <p class="text-on-surface-variant text-sm leading-relaxed max-w-xs">
+                Pathankotâ€™s leading institution for professional skills and academic mastery since 2005.
+            </p>
+            <div class="flex gap-4">
+                <a href="https://www.instagram.com/gyaninstitutepathankot/" class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer">language</a>
+                <a href="https://www.youtube.com/@Gyaninstitute-010" class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer">chat</a>
+                <span class="material-symbols-outlined text-slate-400 hover:text-primary cursor-pointer">mail</span>
+            </div>
+        </div>
+        <div class="grid grid-cols-2 gap-8">
+            <div class="space-y-4">
+                <p class="font-bold text-primary">Quick Links</p>
+                <ul class="space-y-2 text-sm text-on-surface-variant">
+                    <li><a class="hover:text-secondary transition-colors" href="about.html">About Us</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="facilities.html">Facilities</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Privacy Policy</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="#">Careers</a></li>
+                </ul>
+            </div>
+            <div class="space-y-4">
+                <p class="font-bold text-primary">Programs</p>
+                <ul class="space-y-2 text-sm text-on-surface-variant">
+                    <li><a class="hover:text-secondary transition-colors" href="courses.html">Technical</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="courses.html">Management</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="courses.html">Arts & Design</a></li>
+                    <li><a class="hover:text-secondary transition-colors" href="courses.html">Skill Dev</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="space-y-4">
+            <p class="font-bold text-primary">Contact Us</p>
+            <p class="text-sm text-on-surface-variant">Aman Vihar, Patel Chowk, Pathankot, Punjab - 145001</p>
+            <div class="flex items-center gap-2 text-primary font-bold">
+                <span class="material-symbols-outlined">call</span>
+                +91 98780 18003
+            </div>
+            <a href="https://wa.me/919878018003" class="flex items-center gap-2 text-green-600 font-bold">
+                <span class="material-symbols-outlined fill-icon">chat</span>
+                WhatsApp Us
+            </a>
+        </div>
+    </div>
+    <div class="mt-16 pt-8 border-t border-slate-200 text-center text-xs text-slate-400">
+        Â© 2024 GYAN University of Skills. All Rights Reserved.
+    </div>
+</footer>
+
+<!-- Mobile Bottom Nav -->
+<nav class="fixed bottom-0 w-full z-50 rounded-t-xl md:hidden bg-white border-t border-slate-200 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] h-16 flex justify-between items-center px-6 pb-safe overflow-x-auto">
+    <a class="flex flex-col items-center text-on-surface-variant shrink-0" href="index.html">
+        <span class="material-symbols-outlined">home</span>
+        <span class="text-[10px] font-bold">Home</span>
+    </a>
+    <a class="flex flex-col items-center text-primary shrink-0" href="about.html">
+        <span class="material-symbols-outlined fill-icon">info</span>
+        <span class="text-[10px] font-bold">About</span>
+    </a>
+    <a class="flex flex-col items-center text-on-surface-variant shrink-0" href="courses.html">
+        <span class="material-symbols-outlined">book_5</span>
+        <span class="text-[10px] font-bold">Courses</span>
+    </a>
+    <a class="flex flex-col items-center text-on-surface-variant shrink-0" href="facilities.html">
+        <span class="material-symbols-outlined">apartment</span>
+        <span class="text-[10px] font-bold">Facilities</span>
+    </a>
+    <a class="flex flex-col items-center text-on-surface-variant shrink-0" href="gallery.html">
+        <span class="material-symbols-outlined">grid_view</span>
+        <span class="text-[10px] font-bold">Gallery</span>
+    </a>
+    <a class="flex flex-col items-center text-on-surface-variant shrink-0" href="contact.html">
+        <span class="material-symbols-outlined">call</span>
+        <span class="text-[10px] font-bold">Contact</span>
+    </a>
+</nav>
+
+<script src="js/script.js"></script>
+</body>
+</html>
